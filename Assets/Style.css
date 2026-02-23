@@ -1,0 +1,26 @@
+body{
+    background-color: aqua;
+
+}
+h2
+{
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid black;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-bottom: 120px;
+    
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 15px 40px;
+    color: white;
+}
